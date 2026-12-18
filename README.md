@@ -205,6 +205,19 @@ node --test
 
 说明：这次冒烟用的是脚本化的假模型，只能证明「装载、工具调用链路、注入、落盘与重启持久化正常」，不代表真实 LLM 上的回答质量或所有版本 DSH 的兼容性。
 
+<a id="sponsor"></a>
+
+## ☕ 支持作者 / Sponsor
+
+`dsh-neural-mind` 是业余时间维护的开源项目。如果它帮到了你、让你想请作者喝杯奶茶，欢迎**随意打赏**——这只是纯粹的心意支持，不附带额外权益、付费功能或更新承诺；插件本身依然完全开源、免费使用。
+
+- **爱发电**：[afdian.com/a/wmcyywq](https://afdian.com/a/wmcyywq)（5 元/月 或自选金额）
+- **微信赞赏码**（扫码随意打赏）：
+
+  ![微信赞赏码](./assets/sponsor/wechat-praise.png)
+
+谢谢每一份心意 ♡
+
 ## License
 
 [MIT](./LICENSE) © 2026 wmcyywq
