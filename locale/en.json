@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Neural memory and mood",
+    "description": "Offline long-term memory with neuron-assembly encoding and synaptic recall, plus a simulated affect and drive state that is injected each turn and reacts to events. No network requests, no API key."
+  }
+}

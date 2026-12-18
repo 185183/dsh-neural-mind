@@ -1,0 +1,14 @@
+# dsh-neural-mind: 本地神经元记忆 + 情绪/驱力（同一个 DSH bundle）
+# memoryDir 不写死：默认 <DSH_HOME>/neural-memory，或 ~/.dsh-neural-memory
+- insert:
+    - id: neural-mind
+      name: dsh-neural-mind
+      config:
+        enabled: true
+        memoryEnabled: true
+        affectEnabled: true
+        autoCapture: true
+        captureMaxChars: 1200
+        maxResults: 8
+        injectHints: true
+        syncProjectState: true
